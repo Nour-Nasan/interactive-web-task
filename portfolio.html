@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Nour Nasan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Nour.dev</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="products.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="calculator.html">Tools</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item">
+            <button class="theme-toggle-btn" onclick="toggleTheme()" title="Toggle dark mode" aria-label="Toggle dark mode">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0V.5A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2a.5.5 0 0 1 .5-.5zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"/></svg>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-md-6">
+          <h1 class="hero-title">My Work & Experience</h1>
+          <p class="hero-subtitle">
+            I'm a software engineering graduate passionate about full-stack web development and building practical digital solutions. Here are some of my projects and achievements.
+          </p>
+        </div>
+
+        <div class="col-md-6 text-center">
+          <div class="profile-image">
+            <div class="profile-bg"></div>
+            <img src="images/profile1.png" class="img-fluid rounded-circle shadow-lg" alt="Nour Nasan">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="mb-5">
+      <h2 class="fw-bold mb-4">Featured Projects</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card project-card h-100 border-0 shadow-md p-4">
+            <div class="card-body p-0">
+              <div class="project-badge">Graduation Project</div>
+              <h5 class="card-title mb-3">Syrian System for Marketing and Handicrafts</h5>
+              <p class="card-text">A comprehensive web platform for marketing handmade products. Implemented user roles, e-commerce features, real-time chat, notifications, AI recommendations, and bazaar management.</p>
+              <div class="mt-4 pt-3 border-top">
+                <small class="text-secondary">
+                  <strong>Tech:</strong> Python, Django, MySQL, Bootstrap, JavaScript
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card project-card h-100 border-0 shadow-md p-4">
+            <div class="card-body p-0">
+              <div class="project-badge">Backend Development</div>
+              <h5 class="card-title mb-3">Library Indexing System</h5>
+              <p class="card-text">A C++ application that organizes and searches books using advanced data structures. Demonstrates proficiency in algorithms, data structures, and efficient information retrieval systems.</p>
+              <div class="mt-4 pt-3 border-top">
+                <small class="text-secondary">
+                  <strong>Tech:</strong> C++, Data Structures, Algorithms
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card project-card h-100 border-0 shadow-md p-4">
+            <div class="card-body p-0">
+              <div class="project-badge">Frontend Showcase</div>
+              <h5 class="card-title mb-3">Interactive Web Portfolio</h5>
+              <p class="card-text">A modern, responsive web showcase featuring interactive components, a functional calculator, product gallery, blog, and contact form. Built with clean code and professional design.</p>
+              <div class="mt-4 pt-3 border-top">
+                <small class="text-secondary">
+                  <strong>Tech:</strong> HTML5, CSS3, Bootstrap 5, JavaScript
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-0 fw-medium">© 2026 Nour Nasan. Crafted with care and clean code.</p>
+    <p class="small text-secondary mt-2">
+      <a href="https://github.com/Nour-Nasan" target="_blank" rel="noopener noreferrer">GitHub</a>
+      •
+      <a href="mailto:naramn80@gmail.com">Email</a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
